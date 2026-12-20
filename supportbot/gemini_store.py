@@ -7,7 +7,7 @@ import time
 from google import genai
 from google.genai import types
 
-from sync import CHUNK_OVERLAP, CHUNK_TOKENS, Document
+from supportbot.sync import CHUNK_OVERLAP, CHUNK_TOKENS, Document
 
 DEFAULT_STORE_NAME = "support-bot-kb"
 INDEXING_TIMEOUT_SECONDS = 600

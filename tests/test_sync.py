@@ -1,5 +1,5 @@
-from convert import to_markdown
-from sync import Document, content_hash, estimate_chunks, sync
+from supportbot.convert import to_markdown
+from supportbot.sync import Document, content_hash, estimate_chunks, sync
 
 
 def article(id, body="<p>x</p>"):

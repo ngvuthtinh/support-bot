@@ -1,6 +1,6 @@
 import pytest
 
-from convert import slug_for, to_markdown
+from supportbot.convert import slug_for, to_markdown
 
 URL = "https://support.optisigns.com/hc/en-us/articles/123-How-to-Use-It"
 

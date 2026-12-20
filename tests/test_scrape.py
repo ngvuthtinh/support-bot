@@ -1,6 +1,6 @@
 import pytest
 
-from scrape import fetch_articles, save
+from supportbot.scrape import fetch_articles, save
 
 
 def article(id, **extra):

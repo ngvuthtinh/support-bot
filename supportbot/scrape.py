@@ -8,7 +8,7 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util import Retry
 
-from convert import slug_for, to_markdown
+from supportbot.convert import slug_for, to_markdown
 
 # Zendesk "List Articles" with cursor pagination; anonymous requests must name the locale.
 # https://developer.zendesk.com/api-reference/help_center/help-center-api/articles/#list-articles

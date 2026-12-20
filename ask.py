@@ -8,7 +8,7 @@ from typing import Any
 import httpx
 from google.genai import errors, types
 
-from gemini_store import GeminiStore, make_client
+from supportbot.gemini_store import GeminiStore, make_client
 
 # Verbatim from the brief.
 SYSTEM_PROMPT = """You are OptiBot, the customer-support bot for OptiSigns.com.

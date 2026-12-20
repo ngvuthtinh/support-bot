@@ -3,9 +3,9 @@
 import logging
 import sys
 
-from gemini_store import GeminiStore, make_client
-from scrape import fetch_articles, http_get_json
-from sync import sync
+from supportbot.gemini_store import GeminiStore, make_client
+from supportbot.scrape import fetch_articles, http_get_json
+from supportbot.sync import sync
 
 log = logging.getLogger("job")
 
@@ -13,7 +13,7 @@ log = logging.getLogger("job")
 def main() -> int:
     # Libraries log every request, which would bury the counts, so only ours are at INFO.
     logging.basicConfig(level=logging.WARNING, format="%(asctime)s %(message)s")
-    for ours in ("job", "sync"):
+    for ours in ("job", "supportbot"):
         logging.getLogger(ours).setLevel(logging.INFO)
 
     store = GeminiStore(make_client())

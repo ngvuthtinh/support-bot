@@ -6,7 +6,8 @@ WORKDIR /app
 # Dependencies first, so that code changes do not reinstall them.
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev
-COPY *.py ./
+COPY main.py ask.py ./
+COPY supportbot ./supportbot
 
 ENV PATH="/app/.venv/bin:$PATH" PYTHONUNBUFFERED=1
 RUN useradd --system app

@@ -53,7 +53,7 @@ code clarity and README 10, bonus tests +5.
 - Check current API docs and the installed SDK before writing provider code; do not rely on memory.
 - Host: GitHub Actions schedule (`.github/workflows/daily-sync.yml`) running the Docker image; no payment card,
   so DigitalOcean was ruled out. The key is the repository secret `API_KEY`.
-- Keep it small: a few focused modules (`scrape`, `convert`, `sync`, `gemini_store`, `main`, `ask`), no frameworks, no database, no web UI.
+- Keep it small: a few focused modules (`main.py` and `ask.py` at the root; `scrape`, `convert`, `sync`, `gemini_store` in `supportbot/`), no frameworks, no database, no web UI.
 
 ## Facts about the source data (checked 2026-12-20)
 

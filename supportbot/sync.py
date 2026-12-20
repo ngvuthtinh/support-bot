@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from typing import Protocol
 
-from convert import slug_for, to_markdown
+from supportbot.convert import slug_for, to_markdown
 
 # Chunking is done by the store; these are the limits it is given.
 CHUNK_TOKENS = 512
