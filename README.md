@@ -43,9 +43,7 @@ because I found no way to attach an API-created File Search store in the AI Stud
 
 ![The assistant answering "How do I add a YouTube video?" with a cited article URL](docs/assistant-answer.png)
 
-A question the docs cannot answer directly:
-
-![The assistant declining to report live weather and citing the weather app article](docs/out-of-scope-answer.png)
+A question the docs cannot answer directly: [live weather](docs/out-of-scope-answer.png).
 
 ## Trade-offs
 
