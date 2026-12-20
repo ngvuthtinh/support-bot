@@ -1,0 +1,5 @@
+# Allow only what the image needs, so secrets can never be copied in.
+*
+!pyproject.toml
+!uv.lock
+!*.py
