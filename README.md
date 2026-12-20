@@ -38,9 +38,14 @@ First full load: `added=399 failed=0`, 399 files, about 961 chunks. A run with n
 
 ## Assistant
 
-The system prompt is used verbatim ([ask.py](ask.py)).
+The system prompt is used verbatim ([ask.py](ask.py)). The screenshots are from `ask.py` rather than AI Studio,
+because I found no way to attach an API-created File Search store in the AI Studio Playground.
 
 ![The assistant answering "How do I add a YouTube video?" with a cited article URL](docs/assistant-answer.png)
+
+A question the docs cannot answer directly:
+
+![The assistant declining to report live weather and citing the weather app article](docs/out-of-scope-answer.png)
 
 ## Trade-offs
 
