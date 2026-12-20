@@ -48,7 +48,7 @@ code clarity and README 10, bonus tests +5.
 ## Decisions
 
 - Python 3.12. Provider: Gemini API free tier, `google-genai` SDK, File Search store.
-- Model comes from `GEMINI_MODEL` (default `gemini-3.5-flash-lite`; larger Flash models often return 503 on the free tier).
+- Model comes from `GEMINI_MODEL` (default `gemini-3.6-flash`; the lite fallback often drops the `Article URL:` label).
   The key is read from `API_KEY`, falling back to `GEMINI_API_KEY`. Store name: `STORE_NAME`.
 - Check current API docs and the installed SDK before writing provider code; do not rely on memory.
 - Host: GitHub Actions schedule (`.github/workflows/daily-sync.yml`) running the Docker image; no payment card,

@@ -17,9 +17,10 @@ SYSTEM_PROMPT = """You are OptiBot, the customer-support bot for OptiSigns.com.
 • Max 5 bullet points; else link to the doc.
 • Cite up to 3 "Article URL:" lines per reply."""
 
-DEFAULT_MODEL = "gemini-3.5-flash-lite"
-# Used when the main model is overloaded or out of free quota.
-FALLBACK_MODEL = "gemini-3.6-flash"
+# Follows the "Article URL:" citation format of the system prompt.
+DEFAULT_MODEL = "gemini-3.6-flash"
+# Only when the main model is overloaded or out of free quota; it often drops that label.
+FALLBACK_MODEL = "gemini-3.5-flash-lite"
 
 
 def first_available(models: list[str], generate: Callable[[str], Any]) -> tuple[str, Any]:
@@ -36,7 +37,7 @@ def first_available(models: list[str], generate: Callable[[str], Any]) -> tuple[
 
 def ask(question: str) -> tuple[str, types.GenerateContentResponse]:
     # Someone is waiting, so give up on a model quickly and try the other one.
-    client = make_client(attempts=1, timeout_ms=45_000)
+    client = make_client(attempts=1, timeout_ms=60_000)
     search = types.FileSearch(file_search_store_names=[GeminiStore(client).name])
     config = types.GenerateContentConfig(
         system_instruction=SYSTEM_PROMPT, tools=[types.Tool(file_search=search)]
